@@ -1,0 +1,5 @@
+"step","median_error"
+"First version: one rate per mile (median)",54.2
+"+ Adjust for project length",50.4
+"+ Use the typical award (geometric mean)",43.7
+"+ Design milestones and 2020 tool blend (final tool)",38.9
